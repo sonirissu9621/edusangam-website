@@ -22,11 +22,10 @@ window.EDUSANGAM_CONFIG = {
 
   // REQUIRED BEFORE PUBLISHING:
   // Replace this placeholder with your real official EduSangam support email address.
-  contactEmail: "[REPLACE_WITH_OFFICIAL_CONTACT_EMAIL]",
+  contactEmail: "support.edusangam@gmail.com",
 
   // OPTIONAL: Update support hours if you wish to display them on Contact Us
-  supportHours: "[CONFIGURE_SUPPORT_HOURS_BEFORE_PUBLISHING]",
-
+  supportHours: "Monday - Saturday, 10:00 AM - 6:00 PM",
   // Policy effective date — update whenever you revise legal policies
   policyLastUpdated: "Update before publishing",
 
