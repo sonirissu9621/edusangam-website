@@ -178,7 +178,7 @@
       if (!isEmailConfigured(targetEmail)) {
         showStatus(
           "warning",
-          "The official EduSangam support email address has not been configured in js/config.js yet. No email was sent. Site administrator: replace [REPLACE_WITH_OFFICIAL_CONTACT_EMAIL] in edusangam-website/js/config.js before publishing."
+          "The official EduSangam support email address has not been configured in config.js yet. No email was sent. Site administrator: replace [REPLACE_WITH_OFFICIAL_CONTACT_EMAIL] in config.js before publishing."
         );
         return;
       }
