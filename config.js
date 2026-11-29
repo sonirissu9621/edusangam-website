@@ -16,8 +16,8 @@ window.EDUSANGAM_CONFIG = {
 
   // Official Android APK GitHub Release URL
   androidApkUrl:
-    "https://github.com/sonirissu9621/Edusangam-/releases/download/v1.0.0/app-debug.apk",
-  androidReleaseVersion: "v1.0.0",
+  "https://github.com/sonirissu9621/Edusangam-/releases/latest/download/app-debug.apk",
+androidReleaseVersion: "Latest Release",
   androidMinSdkLabel: "Android 7.0 (API 24) and above",
 
   // REQUIRED BEFORE PUBLISHING:
